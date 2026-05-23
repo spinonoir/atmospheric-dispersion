@@ -1,0 +1,13 @@
+[project]
+name = "mma-hazard-mapping"
+version = "0.1.0"
+description = "Educational atmospheric dispersion model for MMA — screening/learning use only"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "jupyter",
+    "nbformat",
+    "nbconvert",
+]
